@@ -1,0 +1,1 @@
+Reemplaza index.html en la carpeta Teto-Navidad-Canto-Corregido-Completo del ZIP original. Conserva todos los MP3, GIF y demás recursos. No requiere Python. Cambios en games.set(1,s=>{ y games.set(18,s=>{. Validación de sintaxis JavaScript realizada; prueba de juego pendiente. Las primeras notas conservan su tiempo original.

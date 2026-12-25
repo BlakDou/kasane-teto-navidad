@@ -1,0 +1,1 @@
+Nivel 01: 520 px/s, velocidades 1/1.2/2/2.2; análisis RMS y flujo multibanda en bloques de 10 ms, caché por URL, fallback por canción, NOTE_SYNC_OFFSET. Reemplazos en start, RHYTHM_SPEEDS y games.set(1). Sintaxis JS validada; pruebas interactivas pendientes. Abrir con Live Server.

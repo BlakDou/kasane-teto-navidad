@@ -1,0 +1,1 @@
+Fase 1: inicio 19 s, pausa estimada 94–104 s, finales por frase estimados. Fases 2 y 3 intactas. Tiempos provisionales, requieren revisión auditiva. Bloques: LYRICS_FASE1 y updateLyricsBubble en index.html; letras-fases.json.

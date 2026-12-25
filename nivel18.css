@@ -1,0 +1,32 @@
+/* Nivel 18: añadir al final del último <style> */
+.tx-shell.furiosa .paper { height:92dvh; max-height:92dvh!important; display:flex; flex-direction:column; overflow:hidden!important; }
+.tx-shell.furiosa .sheet { flex:1 1 0; min-height:0; display:flex; flex-direction:column; overflow:hidden; }
+.tx-shell.furiosa .arena { flex:1 1 0; min-height:0; overflow:hidden; }
+.tx-shell.furiosa .tbStage { flex:1 1 0; min-height:0; height:100%; gap:3px; }
+.tx-shell.furiosa .tbCast { flex:0 1 clamp(50px,14dvh,120px); min-height:0; }
+.tx-shell.furiosa .tbStage canvas { flex:1 1 0; min-height:0; height:0!important; width:100%!important; max-height:none!important; object-fit:contain; }
+.tx-shell.furiosa .tbInfo,.tx-shell.furiosa .tbLife,.tx-shell.furiosa .tbBubble { flex:none; }
+.tx-shell.furiosa .tbLyricLoad { position:static; transform:none; flex:none; align-self:flex-end; }
+.tx-shell.furiosa .tools { flex:0 0 auto; min-height:0; overflow:visible; }
+.tx-shell.furiosa .tbActions:not([hidden]) { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:4px; }
+.tx-shell.furiosa .tbActions button { min-width:0; min-height:38px; height:auto; padding:5px 2px!important; white-space:normal; overflow-wrap:anywhere; font-size:clamp(9px,2vw,13px)!important; line-height:1.15; }
+@media(max-width:480px){ .tx-shell.furiosa .tbActions:not([hidden]) { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+
+.tx-shell.furiosa .tbActions:not([hidden]) {grid-template-columns:repeat(6,minmax(0,1fr));}
+.tx-shell.furiosa .tbInventory:not([hidden]) {grid-template-columns:repeat(2,minmax(0,1fr));}
+.tx-shell.furiosa .tbActions[hidden] {display:none!important;}
+@media(max-width:600px){.tx-shell.furiosa .tbActions:not([hidden]){grid-template-columns:repeat(3,minmax(0,1fr));}.tx-shell.furiosa .tbInventory:not([hidden]){grid-template-columns:repeat(2,minmax(0,1fr));}}
+
+.tx-shell.furiosa .paper {height:auto!important;max-height:94dvh!important;overflow-y:auto!important;display:flex;flex-direction:column;}
+.tx-shell.furiosa .sheet,.tx-shell.furiosa .arena {flex:0 0 auto!important;overflow:visible!important;min-height:0;}
+.tx-shell.furiosa .tbStage {height:auto!important;flex:0 0 auto!important;display:flex;flex-direction:column;gap:8px;}
+.tx-shell.furiosa .tbStage canvas {height:auto!important;max-height:32dvh!important;flex:0 0 auto!important;object-fit:contain;}
+.tx-shell.furiosa .tools {display:flex;flex-direction:column;gap:8px;flex:none;overflow:visible!important;}
+.tx-shell.furiosa .tbLife {position:relative!important;inset:auto!important;transform:none!important;flex:none;height:26px!important;width:100%;margin:0;}
+.tx-shell.furiosa .tbLife>span {line-height:26px;}
+.tx-shell.furiosa .tbLyricFooter {position:static;display:flex;justify-content:flex-end;flex:none;}
+.tx-shell.furiosa .tbLyricLoad {position:static!important;inset:auto!important;transform:none!important;font-size:11px;padding:4px 8px;}
+.tx-shell.furiosa .tbActions[hidden],.tx-shell.furiosa .tbChoice[hidden]{display:none!important;}
+.tx-shell.furiosa .tbBubble[data-speaker="0"]{border-color:#ee427d;align-self:flex-start;}
+.tx-shell.furiosa .tbBubble[data-speaker="1"]{border-color:#25dcd2;align-self:center;}
+.tx-shell.furiosa .tbBubble[data-speaker="2"]{border-color:#f7c838;align-self:flex-end;}

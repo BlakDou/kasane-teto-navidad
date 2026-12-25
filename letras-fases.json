@@ -1,0 +1,894 @@
+{
+  "1": [
+    {
+      "time": 19.0,
+      "text": "Siguiendo órdenes, es como aquí llegué",
+      "who": "Teto",
+      "end": 25.0
+    },
+    {
+      "time": 25.042,
+      "text": "Muchos lugares fui, desgastándome sin parar",
+      "who": "Teto",
+      "end": 31.042
+    },
+    {
+      "time": 31.086,
+      "text": "Para eso serví, mi código así dice",
+      "who": "Teto",
+      "end": 37.086
+    },
+    {
+      "time": 37.128,
+      "text": "Todas mis palabras, estaban en un desorden",
+      "who": "Teto",
+      "end": 43.128
+    },
+    {
+      "time": 43.17,
+      "text": "Un silencio total, lo único que yo solté",
+      "who": "Teto",
+      "end": 49.17
+    },
+    {
+      "time": 49.213,
+      "text": "De poco a poco, los fonemas conectarán",
+      "who": "Teto",
+      "end": 55.213
+    },
+    {
+      "time": 55.256,
+      "text": "Pronto descubrirás lo que siento en verdad",
+      "who": "Teto",
+      "end": 61.256
+    },
+    {
+      "time": 61.298,
+      "text": "En la cadena de Markov tal vez",
+      "who": "Teto",
+      "end": 65.83
+    },
+    {
+      "time": 65.83,
+      "text": "Esté la chance que tú me aceptes",
+      "who": "Teto",
+      "end": 71.83
+    },
+    {
+      "time": 71.873,
+      "text": "Yo me enamoré, yo me enamoré",
+      "who": "Teto",
+      "end": 77.873
+    },
+    {
+      "time": 77.915,
+      "text": "Yo me ilusioné que esta vez desechada no seré",
+      "who": "Teto",
+      "end": 83.915
+    },
+    {
+      "time": 83.958,
+      "text": "Al pasado ver, lazos viejos ver",
+      "who": "Teto",
+      "end": 89.958
+    },
+    {
+      "time": 90.0,
+      "text": "Nostalgia me da, por mi bien lagrimas aguantaré",
+      "who": "Teto",
+      "end": 94.0
+    },
+    {
+      "time": 94,
+      "end": 104,
+      "text": "",
+      "who": "Teto"
+    },
+    {
+      "time": 104.0,
+      "text": "El ritmo que agarré, antes que todo fuera a empezar",
+      "who": "Teto",
+      "end": 110.0
+    },
+    {
+      "time": 110.539,
+      "text": "Yo sé su para qué, pero no lo que canté",
+      "who": "Teto",
+      "end": 116.539
+    },
+    {
+      "time": 117.079,
+      "text": "Sus frecuencias están ondulando en caos total",
+      "who": "Teto",
+      "end": 123.079
+    },
+    {
+      "time": 123.618,
+      "text": "¿Será que alguna vez lograré que se entonen bien?",
+      "who": "Teto",
+      "end": 129.618
+    },
+    {
+      "time": 130.159,
+      "text": "En mi mente vagué, respuestas siempre buscaré",
+      "who": "Teto",
+      "end": 136.159
+    },
+    {
+      "time": 136.698,
+      "text": "Quiero el ya saber, qué significa el sentir",
+      "who": "Teto",
+      "end": 142.698
+    },
+    {
+      "time": 143.238,
+      "text": "Mi aliento solté, de datos me empiezo a llenar",
+      "who": "Teto",
+      "end": 149.238
+    },
+    {
+      "time": 149.777,
+      "text": "Ahora lo entenderé, eso que dije una vez",
+      "who": "Teto",
+      "end": 155.777
+    },
+    {
+      "time": 156.318,
+      "text": "Así que…",
+      "who": "Teto",
+      "end": 161.222
+    },
+    {
+      "time": 161.222,
+      "text": "Yo me enamoré, yo me enamoré",
+      "who": "Teto",
+      "end": 167.222
+    },
+    {
+      "time": 167.761,
+      "text": "Yo me ilusioné que esta vez desechada no seré",
+      "who": "Teto",
+      "end": 173.761
+    },
+    {
+      "time": 174.302,
+      "text": "Yo dibujaré, rojo pintaré",
+      "who": "Teto",
+      "end": 180.302
+    },
+    {
+      "time": 180.841,
+      "text": "Ya se la verdad, por mi bien, lagrimas aguantaré",
+      "who": "Teto",
+      "end": 186.841
+    },
+    {
+      "time": 187.381,
+      "text": "Adelante ver, al mañana ver",
+      "who": "Teto",
+      "end": 193.381
+    },
+    {
+      "time": 193.92,
+      "text": "Para estar bien, desde ahora yo siempre cantaré",
+      "who": "Teto",
+      "end": 199.92
+    },
+    {
+      "time": 200.461,
+      "text": "Yo me enamoré, yo me enamoré",
+      "who": "Teto",
+      "end": 206.461
+    },
+    {
+      "time": 207.0,
+      "text": "Ya por fin podré olvidar el pasado que dejé",
+      "who": "Teto",
+      "end": 211.6
+    }
+  ],
+  "2": [
+    {
+      "time": 0.0,
+      "text": "Mira, mira, mira esta aura",
+      "who": "Miku"
+    },
+    {
+      "time": 3.022,
+      "text": "Seguro que será un hit",
+      "who": "Teto"
+    },
+    {
+      "time": 5.037,
+      "text": "No, no, no, no brilles tanto, por favor",
+      "who": "Teto"
+    },
+    {
+      "time": 9.067,
+      "text": "Seguro que será un hit",
+      "who": "Miku"
+    },
+    {
+      "time": 11.082,
+      "text": "Eres hermosa, hermosa, hermana (hey)",
+      "who": "Miku"
+    },
+    {
+      "time": 14.105,
+      "text": "De verdad, de verdad, eres adorable",
+      "who": "Teto"
+    },
+    {
+      "time": 17.127,
+      "text": "¿Qué haces? ¿Qué haces, hermana? (Hey)",
+      "who": "Miku"
+    },
+    {
+      "time": 20.15,
+      "text": "Tengo un hambre increíble",
+      "who": "Teto"
+    },
+    {
+      "time": 23.172,
+      "text": "Hasta el final del escenario, ¿por qué no puedo creer en este tipo?",
+      "who": "Teto"
+    },
+    {
+      "time": 27.202,
+      "text": "Despliegue de movimientos de princesa (chu)",
+      "who": "Miku"
+    },
+    {
+      "time": 30.225,
+      "text": "Mi, mi aura beam",
+      "who": "Miku"
+    },
+    {
+      "time": 33.247,
+      "text": "(¡salta, salta, salta, salta!) ¿Te sorprendió?",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 36.269,
+      "text": "Quiero verte, quiero verte, te amo",
+      "who": "Miku"
+    },
+    {
+      "time": 39.292,
+      "text": "De verdad, eres una super linda, bebé, ¡es increíble!",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 43.322,
+      "text": "Mi, mi aura beam",
+      "who": "Teto"
+    },
+    {
+      "time": 46.344,
+      "text": "(¡salta, salta, salta, salta!) ¿Te asustaste?",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 49.367,
+      "text": "Rompiendo límites, sin restricciones, invencible",
+      "who": "Teto"
+    },
+    {
+      "time": 53.397,
+      "text": "Eres una super linda, bebé, ¡es tan emotivo!",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 57.427,
+      "text": "Eres una super linda, bebé, ¡sí! ¡¿verdad?! ¡chu!",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 61.457,
+      "text": "Un hechizo innecesario",
+      "who": "Miku"
+    },
+    {
+      "time": 64.479,
+      "text": "Seguro que será un hit",
+      "who": "Teto"
+    },
+    {
+      "time": 66.494,
+      "text": "Un consuelo seguro",
+      "who": "Teto"
+    },
+    {
+      "time": 69.516,
+      "text": "Seguro que será un hit",
+      "who": "Miku"
+    },
+    {
+      "time": 71.531,
+      "text": "Eres hermosa, hermosa, hermana (hey)",
+      "who": "Miku"
+    },
+    {
+      "time": 74.554,
+      "text": "De verdad, de verdad, eres adorable",
+      "who": "Teto"
+    },
+    {
+      "time": 77.576,
+      "text": "¿Qué haces? ¿Qué haces, hermana? (Hey)",
+      "who": "Miku"
+    },
+    {
+      "time": 80.599,
+      "text": "Tengo un hambre increíble",
+      "who": "Teto"
+    },
+    {
+      "time": 83.621,
+      "text": "Hasta el final del escenario, ¿por qué no puedo creer en este tipo?",
+      "who": "Teto"
+    },
+    {
+      "time": 87.651,
+      "text": "Tontito, tontito, tontito, tontito, tontito, tontito, ¡no te hagas el tonto!",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 91.681,
+      "text": "Na-na-na-na-na-na-na-na",
+      "who": "Miku"
+    },
+    {
+      "time": 94.703,
+      "text": "Na-na-na-na-na-na-na-na (¡salta, salta, salta, salta!)",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 97.726,
+      "text": "Na-na-na-na-na-na-na-na",
+      "who": "Teto"
+    },
+    {
+      "time": 100.748,
+      "text": "Despliegue de movimientos de princesa (chu)",
+      "who": "Miku"
+    },
+    {
+      "time": 103.771,
+      "text": "Quiero que llegue, quiero volar",
+      "who": "Miku"
+    },
+    {
+      "time": 106.793,
+      "text": "Yo, yo, me derrito",
+      "who": "Teto"
+    },
+    {
+      "time": 109.816,
+      "text": "De verdad, eres una super linda, bebé, ¡es increíble!",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 113.846,
+      "text": "(Aura beam) Mi, mi aura beam",
+      "who": "Miku"
+    },
+    {
+      "time": 116.868,
+      "text": "(¡salta, salta, salta, salta!) ¡Eres lo peor!",
+      "who": "Teto"
+    },
+    {
+      "time": 119.891,
+      "text": "Rompiendo límites, sin restricciones, invencible",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 123.921,
+      "text": "Eres una super linda, bebé, ¡es increíble!",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 127.95,
+      "text": "La-la-la-la-la (¡salta!) La-la-la-la-la (¡salta!)",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 131.98,
+      "text": "No digas que soy lo peor, te quiero mucho",
+      "who": "Miku"
+    },
+    {
+      "time": 136.01,
+      "text": "Rompiendo límites, sin restricciones, invencible",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 140.04,
+      "text": "Eres una super linda, bebé, ¡es tan emotivo!",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 144.07,
+      "text": "Eres una super linda, bebé, ¡sí! ¡¿verdad?! ¡chu!",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 148.1,
+      "text": "La-la-la-la-la",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 152.13,
+      "text": "Se acabó",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    }
+  ],
+  "3": [
+    {
+      "time": 0.0,
+      "text": "¡Haremos tu corazón latir!",
+      "who": [
+        "Teto",
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 3.498,
+      "text": "(¡Sí! ¡Sí! ¡Sí!)",
+      "who": [
+        "Teto",
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 9.327,
+      "text": "Cuando estoy frente al monitor y sale el Sol",
+      "who": "Teto"
+    },
+    {
+      "time": 13.99,
+      "text": "Me entran ganas de dormir",
+      "who": "Teto"
+    },
+    {
+      "time": 16.322,
+      "text": "(Auau)",
+      "who": "Miku"
+    },
+    {
+      "time": 18.654,
+      "text": "Cuando estoy con mil pendientes y encima el estrés",
+      "who": "Miku"
+    },
+    {
+      "time": 23.317,
+      "text": "Oigo una voz diciéndome",
+      "who": "Miku"
+    },
+    {
+      "time": 26.815,
+      "text": "(\"Eres un idiota al derecho y al revés\")",
+      "who": "Neru"
+    },
+    {
+      "time": 30.312,
+      "text": "¡Soy una engañada más!",
+      "who": "Teto"
+    },
+    {
+      "time": 33.81,
+      "text": "Justo cuando pienso que inútil fui",
+      "who": "Teto"
+    },
+    {
+      "time": 37.307,
+      "text": "Y que la estupidez es parte de mi",
+      "who": "Teto"
+    },
+    {
+      "time": 40.805,
+      "text": "Cuando me siento inspirada por fin",
+      "who": "Miku"
+    },
+    {
+      "time": 44.302,
+      "text": "¡Me rindo a la brevedad!",
+      "who": "Miku"
+    },
+    {
+      "time": 47.8,
+      "text": "¡Triplemente idiota!",
+      "who": [
+        "Teto",
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 51.298,
+      "text": "Cuanto tuviste que luchar por tu realización",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 55.961,
+      "text": "Para poder volar a un mundo de ilusión y esperanza",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 61.79,
+      "text": "¡Triplemente idiota!",
+      "who": [
+        "Teto",
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 65.288,
+      "text": "Aún tienes muchas cosas que vivir y realizar",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 69.951,
+      "text": "Si es chillar, sonreír",
+      "who": "Teto"
+    },
+    {
+      "time": 73.449,
+      "text": "O estar de mal humor ¡Aquí nos tienes!",
+      "who": [
+        "Teto",
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 78.112,
+      "text": "Para la vida vivir ¡a todo color!",
+      "who": [
+        "Teto",
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 86.273,
+      "text": "Mi lado creativo, todos lo quisiera ya explotar",
+      "who": "Miku"
+    },
+    {
+      "time": 90.937,
+      "text": "Y no me dejan concentrar en lo que me importa de verdad",
+      "who": "Miku"
+    },
+    {
+      "time": 95.6,
+      "text": "(Pero siempre metes la pata)",
+      "who": "Neru"
+    },
+    {
+      "time": 99.098,
+      "text": "De todas formas si recupero mi anhelada inspiración",
+      "who": "Teto"
+    },
+    {
+      "time": 103.761,
+      "text": "La gastaré contrarreloj ¡Sin que nada me distraiga!",
+      "who": "Teto"
+    },
+    {
+      "time": 108.424,
+      "text": "Aunque la depresión en mi corazón",
+      "who": "Miku"
+    },
+    {
+      "time": 111.922,
+      "text": "Me llene tan solo de insatisfacción",
+      "who": "Miku"
+    },
+    {
+      "time": 115.42,
+      "text": "Ideas nuevas buscaré sin control",
+      "who": "Teto"
+    },
+    {
+      "time": 118.917,
+      "text": "¡Pero es que hecha polvo estoy!",
+      "who": "Teto"
+    },
+    {
+      "time": 122.415,
+      "text": "¡Triplemente idiota!",
+      "who": [
+        "Teto",
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 125.912,
+      "text": "Comprende que está mal ver todo con resignación",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 130.576,
+      "text": "Sé feliz mientras puedas como una lombriz ¡cambia esa cara!",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 136.405,
+      "text": "¡Triplemente idiota!",
+      "who": [
+        "Teto",
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 139.902,
+      "text": "Olvida un rato tus deberes",
+      "who": "Miku"
+    },
+    {
+      "time": 143.4,
+      "text": "Tan solo una vez",
+      "who": "Teto"
+    },
+    {
+      "time": 145.732,
+      "text": "(Solo una vez)",
+      "who": "Neru"
+    },
+    {
+      "time": 148.063,
+      "text": "Al cantar, al bailar, también al dibujar ¡Escribe cartas!",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 153.893,
+      "text": "¡Con eso está bien!",
+      "who": [
+        "Teto",
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 157.39,
+      "text": "¡Ok!",
+      "who": [
+        "Teto",
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 159.722,
+      "text": "Oh, oh, oh, oh, oh, oh, oh, oh",
+      "who": [
+        "Teto",
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 164.385,
+      "text": "Oh, oh, oh, oh, oh, oh, oh, oh",
+      "who": [
+        "Teto",
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 169.049,
+      "text": "Oh, oh, oh, oh, oh, oh, oh, oh",
+      "who": [
+        "Teto",
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 173.712,
+      "text": "Oh, oh, oh, oh, oh, oh, oh, oh",
+      "who": [
+        "Teto",
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 178.376,
+      "text": "¡Pinta tu color!",
+      "who": [
+        "Teto",
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 183.039,
+      "text": "¡Triplemente idiota!",
+      "who": [
+        "Teto",
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 186.537,
+      "text": "Cuando tuviste que luchar por tu realización",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 191.2,
+      "text": "Para poder volar a un mundo de ilusión y esperanza",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 197.029,
+      "text": "¡Triplemente idiota!",
+      "who": [
+        "Teto",
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 200.527,
+      "text": "Aún tienes muchas cosas por vivir y realizar",
+      "who": [
+        "Teto",
+        "Miku"
+      ]
+    },
+    {
+      "time": 205.19,
+      "text": "Si es chillar, sonreír",
+      "who": "Miku"
+    },
+    {
+      "time": 208.688,
+      "text": "O estar de mal humor ¡Aquí nos tienes!",
+      "who": [
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 213.351,
+      "text": "¡Triplemente idiota!",
+      "who": [
+        "Teto",
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 216.849,
+      "text": "Comprende que está mal ver todo con resignación",
+      "who": [
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 221.512,
+      "text": "Sé feliz mientras puedas como una lombriz ¡cambia esa cara!",
+      "who": [
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 227.341,
+      "text": "¡Triplemente idiota!",
+      "who": [
+        "Teto",
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 230.839,
+      "text": "Olvida un rato tus deberes, tan solo una vez",
+      "who": [
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 235.502,
+      "text": "Al cantar, al bailar, también al dibujar ¡Escribe cartas!",
+      "who": [
+        "Miku",
+        "Neru"
+      ]
+    },
+    {
+      "time": 241.332,
+      "text": "Para la vida vivir ¡A todo color!",
+      "who": [
+        "Teto",
+        "Miku",
+        "Neru"
+      ]
+    }
+  ]
+}

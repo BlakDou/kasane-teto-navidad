@@ -1,0 +1,1 @@
+Extrae el ZIP original. Extrae este parche dentro de la carpeta que contiene index.html, reemplaza los archivos y ejecuta INSTALAR.bat (requiere Python). Abre index.html. Se crea copia de seguridad. No se verificaron auditivamente los subtitulos ni se probo el navegador.

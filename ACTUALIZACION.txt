@@ -1,0 +1,8 @@
+ACTUALIZACIÓN WEB — cambios sobre el index.html recibido
+HTML: viewport, description, Open Graph básico, favicon SVG.
+JS: antes de difficulty(id), SONGS y RHYTHM_SPEEDS; selector en difficulty; ruta de audio en start; récord en finish; bloque games.set(1) usa onsets extraídos de los 18 MP3 mediante flujo espectral. BPM estimados, no verificados a oído. Ajuste de notas al generar el chart; cambiar dificultad reinicia la partida. 
+Nivel 02 y Árbol: se conservan studioTeto y saveToTree del archivo recibido.
+Nivel 18: se conserva motor recibido; cruceta táctil añadida. Los globos de diálogo siguen siendo pulsables para avanzar. Sprites PNG externos no incluidos en el ZIP recibido.
+CSS: estilos añadidos antes de </body>.
+Publicación: extraer ZIP y subir el contenido de la carpeta raíz, no ejecutar instaladores antiguos. Comprobar los 18 niveles, audios, controles, logros y exportación en navegador. Los récords y dibujos locales dependen del origen web; no migran automáticamente desde file://. Configurar og:image con URL pública si se desea vista previa con imagen.
+Validación: sintaxis JS y CRC del ZIP; no prueba interactiva. No se garantiza sincronía musical perfecta, dificultad siempre esquivable ni ausencia de errores de ejecución.
